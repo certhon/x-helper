@@ -14,8 +14,8 @@ X Helper does not collect your X data. All of it stays on your own device. X 助
 - **Post analytics:** views, posts, engagement rate, replies received and follower change, compared with the previous period. Views by day, by format and by posting hour, and your posts ranked by how many times the median each got.
 - **Who replied** and **To reply:** everyone who replied to you, grouped by person, and the replies you haven't answered yet.
 - **AI reply drafts:** an **AI** button under every post writes a draft in your tone; you edit and send it yourself. A post assistant in the composer polishes, expands or threads your own posts. 100 free drafts a day, plus 200 more you can claim each day on [the website](https://x.muyear.com/claim/), redeem codes, or your own OpenAI-compatible API.
-- **Auto reply:** writes and posts replies in a Home timeline you choose, at 20–30 second gaps. Read the risk warning first; X bans this kind of automation.
-- **Viral search, Benchmarks, Inspiration, My circle:** find popular posts, study accounts like yours, save posts worth learning from, and share an image of the people you talk with most.
+- **Auto reply:** writes and posts replies in a Home timeline you choose, at 20–30 second gaps. Choose whether to reply to posts with images or video and to long posts, and reply to each person at most once a day. Read the risk warning first; X bans this kind of automation.
+- **Viral search, Benchmarks, Inspiration, My circle:** find popular posts (including a minimum view count that X Helper applies on the results page), study accounts like yours, save posts worth learning from, and share an image of the people you talk with most.
 - **Scheduled posts and Post drafts on a timer**, plus a **pre-post check** next to the composer for outside links, too many hashtags or mentions, and your own sensitive words.
 - **People notes and Follower quality:** private notes on anyone, shown on their posts; see how many of your followers look fake or inactive.
 - **Follow management:** see who doesn't follow you back; auto unfollow with a whitelist; auto follow from another account's lists, your own followers, or your followers' followers, filtered by bio keywords, follower count and verification.
@@ -51,6 +51,7 @@ Each sync adds to what you already have (up to 120 days).
 
 - **Analytics:** pick **Last 7 / 30 / 90 days**. Cards compare with the period before it. See views by posting day, average views by format and by posting hour, and sort your posts by views, engagement, likes or replies. The badge (for example `2.4×`) is the post's views divided by the median. **Export CSV** saves the list.
 - **Viral search:** set keywords, minimum likes (100 by default) and a date range, then **Search on X** opens X's advanced search. The same tool is on [the website](https://x.muyear.com/tools/search/).
+  - X search has no view filter, so **Minimum views (filtered by X Helper)** works differently: on the results page X Helper folds away posts below that many views. Posts without a view count stay. A bar at the bottom shows how many were folded, with **Show all** to switch back. It only applies to the search you opened from X Helper; you'll see fewer results, so scroll further.
 - **Benchmarks:** **Add** accounts like yours, then **Read benchmark accounts** to see their recent posts and what performed well.
 - **My circle:** the people you interact with most, as an image you can share with **Post on X**.
 
@@ -95,6 +96,13 @@ With the built-in AI, the post text needed for a draft is sent to the AI service
 ### 9. Auto reply
 
 **Auto reply** writes and posts replies automatically in your X Home timeline, 20–30 seconds apart, 50 per round, up to 40 rounds, with up to 2000 a day. Optionally enter a **Home tab name** (one of your Home tabs) and **Post keywords** (space separated, any one matches), and your reply requirements. Tick **I understand the risk and accept responsibility if my account is limited or suspended**, then **Start auto reply**. X explicitly bans this kind of automation, and every reply is posted publicly from your account.
+
+Under **Which posts to reply to**:
+- **Reply to posts with images or video:** untick to skip them. AI only reads the text.
+- **Reply to long posts that need "Show more":** untick to skip them. The timeline shows only the start of a long post, so AI may misread it.
+- **Reply to each person at most once a day:** skips anyone you've already auto-replied to today (by your computer's date).
+
+Your choices are remembered, and changes apply to a running task from the next reply.
 
 ### 10. Inspiration and scheduled posts
 
@@ -144,6 +152,7 @@ Everything X Helper reads or records stays in your browser (`chrome.storage.loca
 
 - 「数据分析」：顶部选「近 7 / 30 / 90 天」，卡片和前一段时间比较。可以看每天发帖的浏览量、不同形式和发帖时段的平均浏览，帖子可以按浏览、互动率、点赞、回复排序。右边的倍数（比如 `2.4×`）是浏览量除以中位数。「导出 CSV」保存列表。
 - 「爆款搜索」：填关键词、最少点赞数（默认 100）和时间范围，点「去 X 搜索」打开 X 的高级搜索。[官网](https://x.muyear.com/tools/search/)也有网页版。
+  - X 的搜索没有浏览量条件，所以「最少浏览（插件筛选）」的做法不同：在搜索结果页上，插件把浏览量不够的帖子收起来，读不到浏览数的保留。底部提示条显示收起了几条，点「显示全部」可以切回。只对从插件打开的那次搜索生效；结果会变少，要往下多滚一些。
 - 「对标账号」：「添加」和你同类的账号，点「读取对标账号」看他们最近的帖子哪些表现好。
 - 「我的互动圈」：和你互动最多的人，可以做成图片，点「一键发帖」分享。
 
@@ -188,6 +197,13 @@ Everything X Helper reads or records stays in your browser (`chrome.storage.loca
 ### 9. 全自动回复
 
 「全自动回复」在 X 首页时间线里自动生成并发出回复，每条间隔 20～30 秒，每轮 50 条，最多 40 轮，每天最多 2000 条。可以填「首页标签名称（可选）」（你首页的某个标签）、「帖子关键词（可选）」（空格分开，任意一个匹配就回）和回复要求。勾选「我已了解风险，账号被限流或封号的后果由我自己承担」，再点「开始全自动回复」。X 明确禁止这类自动化，所有回复都会以你的账号公开发出。
+
+「回复哪些帖子」里：
+- 「回复带图片或视频的帖子」：不勾选就跳过。AI 只读得到文字。
+- 「回复需要「显示更多」才能看全的长帖」：不勾选就跳过。时间线里只显示长帖的前一段，AI 可能理解偏。
+- 「同一个人的帖子，一天只回一条」：今天已经自动回复过的人就跳过，按电脑上的日期算。
+
+勾选会记住，任务进行中改了，从下一条回复开始生效。
 
 ### 10. 灵感库和定时发布
 
